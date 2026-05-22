@@ -92,7 +92,7 @@ skillforge-ai/
 
 ```bash
 # Clone the repository
-git clone https://github.com/GitwithHaseeb/SkillForge-AI.git
+git clone (https://github.com/ghaniatanveer/SkillForge-AI)
 cd SkillForge-AI
 
 # Install dependencies
